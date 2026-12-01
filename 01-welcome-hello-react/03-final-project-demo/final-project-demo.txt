@@ -1,6 +1,6 @@
 Final Project Demo
 ------------------
-- The final project is to create an e-commerce web application
+- The course' final project is an e-commerce web app w/ the following features:
     - Login feature
         - Admin
         - User (customer)

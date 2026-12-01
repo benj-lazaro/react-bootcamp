@@ -1,18 +1,17 @@
 Welcome
 -------
-- This is a job-focused course (bootcamp)
+- This is a job-focused course (boot camp)
     - Learning the best practices that real companies use    
     
-    - Concludes with a final project that mirrors real world experience
+    - Concludes w/ a final project that mirrors real-world experience
         - Gain knowledge on React
-        - Gain confidence to build own dynamic web application
+        - Gain confidence to build a dynamic web app
         - Add React projects to one's portfolio
-    
-    - Includes 9 projects and 15+ assignments
-        - Provide plenty of hands-on practice
 
-    - Course is designed to be
+    - Includes nine (9) project & fifteen (15) assignments
+        - Plenty of hands-on practice
+
+    - This course is designed to be
+        - Beginner-friendly
         - Hands-on
-        - Project based
-        - Beginner friendly
-    
+        - Project-based

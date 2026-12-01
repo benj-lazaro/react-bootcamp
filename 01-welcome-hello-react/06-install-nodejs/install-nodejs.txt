@@ -5,12 +5,12 @@ Install Node.JS
     - Website (https://nodejs.org/en)
 
 
-- Once installation is successful
-    - Next is to create a Project using Vite
+- Once the Node.js is installed successfully
+    - Create a React project using Vite 
 
-    - Vite uses Node.JS
-        - To server (host) a React project
-            - Spins a local development server that allows to see live changes
+    - Vite uses Node.js
+        - To serve (host) a React project
+            - Spins a local dev server that allows to see live changes
 
-        - To provide the necessary environment for
+        - To provide an environment for
             - Running the server & handling requests

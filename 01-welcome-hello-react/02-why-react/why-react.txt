@@ -1,46 +1,44 @@
 Why Should You Learn React?
 ---------------------------
-- React is a JavaScript library
-    - Created by Facebook
+- React is a JavaScript library that is created by Facebook
+    - It is used to build reactive user interface (UI)
+        - It is a part of the web app that users interact w/
+        - e.g. buttons, dashboards, forms, menus, etc.
 
-    - Used to build reactive user interfaces (UI)
-        - Part of a web application that users interact with
-        - e.g. forms, menus, buttons, dashboards, etc.
-
-    - It simplifies the development of modern web applications
+    - Simplifies the development of modern-day web apps
         - By enabling component-based architecture
 
 
-- Key features
+- React's key features:
     - Component-based architecture
-        - It breaks complex UI into small, reusable pieces called as "components"
-        - Think of a "component" as a Lego block
+        - Breaks complex UIs into small, reusable pieces known as "components"
+        - Think of a component as a Lego block
         - Combine components to build anything that you want
 
-    - Fast updates with Virtual DOM
+    - Fast updates w/ Virtual DOM
         - Update ONLY what is needed
     
     - Declarative approach
         - Describe what the UI should look like
         - React takes care of the updates
-        - Makes code simpler to read & maintain
+        - This makes the code simpler to read & maintain
 
     - Huge ecosystem & community
-        - Vast library of 3rd-party components & tools
-        - With strong community support
+        - React has a vast library of 3rd-party components & tools
+        - It has a strong community support
 
 
 - Benefits of learning React
     - Build modern, interactive web apps
-        - It is a powerful tool for creating modern, highly interactive web app
-        - WIth a smooth & responsive user experience
+        - React is a powerful tool for creating modern, highly interactive web app
+        - Offers a smooth & responsive user experience (UX)
 
-    - Boosts frontend developer career
-        - Highly sought skill for frontend developer jobs
+    - Boots front-end developer career
+        - React is a highly sought skill for front-end developer jobs
         - Widely adopted by leading companies
         - High demand in the job market
-  
+
     - Learn transferable concepts
-        - Gain deeper understanding of core concepts
-        - Concepts that apply to other modern frontend frameworks & libraries
-        - Help becoming a versatile developer
+        - Gain deeper understanding of the core concepts
+        - Concepts that can be applied to other front-end frameworks & libraries
+        - Help become a versatile developer

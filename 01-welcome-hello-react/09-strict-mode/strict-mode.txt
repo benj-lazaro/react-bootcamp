@@ -1,6 +1,6 @@
 Strict Mode
 -----------
-- "StrictMode" is a helper Method that
+- The "StrictMode" is a helper Method that
     - Double-checks your code during development
 
     - Warns about unsafe code and spot side-effects
@@ -12,21 +12,20 @@ Strict Mode
         - Seen by users on the browser
 
 
-- Within a React application (e.g. "src/main.jsx")
-    - It is imported using the statement
+- Inside a React app (e.g. "src/main.jsx")
+    - The "StrictMode" is imported using the statement "import"
 
         import { StrictMode } from "react";
 
-    - W/in the createRoot(document.getElementById('root'))render()
-        - Calls the Component <StrictMode> similar to that of a HTML element
-        - With the corresponding content placed in-between
+    - In the "createRoot(document.getElementById('root'))render()"
+        - The component <StrictMode> is called similar to that of a HTML element w/
+            - The corresponding content placed in-between
 
-        <StrictMode>
-            ...
-        </StrictMode>
+                <StrictMode>
+                    ...
+                </StrictMode>
 
 
-- "StrictMode" can be removed from a React application
-    - Remove the corresponding "import" statement
-
+- The "StrictMode" can be removed from a React application
+    - By removing corresponding "import" statement
     - Replace the Component <StrictMode> w/ an HTML element <div>
