@@ -6,7 +6,7 @@ How React Binds
 
 - The "createRoot()" function
     - Imported from "react-dom/client"
-        - NOTE: React-DOM is a part of React that renders content in the browser
+        - NOTE: React-DOM is a part of React that renders content on the browser
 
     - Calls the method "document.getElementById()"
         - From the "createRoot()" function's parameter list
