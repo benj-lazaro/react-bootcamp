@@ -1,31 +1,36 @@
 Final Project Demo
 ------------------
-- The course' final project is an e-commerce web app w/ the following features:
-    - Login feature
-        - Admin
-        - User (customer)
-
-    - Shopping cart
-
-    - Local search for specific products
-        - Automatically filters the listed products as the user types
-
-    - Notification
-        - User adds an item to the shopping cart
-        - User login / sign-up
+- A walkthrough of the final (project) application
+    - CandleOPedia is an e-commerce application that sells candles 
     
-    - Product details
-        - Quick view of the selected product
-        - Provide details about the product
+    - It comes w/ the following features:
+        - Login/Signup
+            - Admin
+            - User
 
-    - Checkout
-        - Shipping information
-        - Order summary
-        - Generation of Order ID when item(s) is/are checked out
+        - Shopping cart
+            - Unregistered users can NOT view the contents of the shopping cart
+            - However, allows to add items (i.e. candles) in the cart
+
+        - Local search
+            - For specific product search
+            - Automatically filters the listed products as a user types details
+
+        - Notification
+            - User adds an item to the shopping cart
+            - User login / sign-up
     
-    - Manage products (Admin)
-        - Manage product details & stocks
+        - Product details
+            - Quick view of the selected product
+            - Provide details about the product
 
+        - Checkout
+            - Shipping information
+            - Order summary
+            - Generation of Order ID when item(s) is/are checked out
+    
+        - Product / Order Management (Admin)
+            - Manage product details & stocks
 
-    - Order management (Admin)
-        - Managed placed orders by customers
+        - Order management (Admin)
+            - Managed placed orders by customers
