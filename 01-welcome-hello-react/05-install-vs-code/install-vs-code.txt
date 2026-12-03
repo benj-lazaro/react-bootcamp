@@ -6,9 +6,22 @@ Install Visual Studio Code
 
 - Install the following VS Code extensions
     - Material Icon Theme
+        - NOT vital but ensures that the icons
+        - On the VS Code's Explorer are identical to that of the author's
+    
     - Prettier - Code Formatter
+        - Launch VS Code's settings
+        
+        - On the "Default formatter"
+            - Assign this extension
 
+        - Close settings to save changes
 
+    - IMPORTANT: Disable the following (pre-installed) extensions
+        - Github Copilot
+        - Github Copilot Chat
+
+    
 - VS Code settings
     - Search for "Default Formatter"
     - Select the menu option "Prettier - Code Formatter"
