@@ -1,31 +1,33 @@
 Strict Mode
 -----------
-- The "StrictMode" is a helper Method that
-    - Double-checks your code during development
+- The "StrictMode" imported from "react" is like a helper method that
+    - Watches the code during development
 
-    - Warns about unsafe code and spot side-effects
-        - e.g. Outdated lifecycle methods
+    - Warns about unsafe code (e.g. outdated lifecycle methods)
+        - Sometimes help spot side-effects
 
-    - Help prepare code for future versions of React
+    - Helps prepare the code for future versions of React
 
-    - Does NOT CHANGE (or influence) the rendered output
-        - Seen by users on the browser
+    - Does NOT CHANGE (influence) the rendered output in the DOM
+
+    - Can be removed by
+        - Deleting the corresponding "import" statement
+        
+        - Deleting the <StrictMode> component from w/in the method "createRoot()"
+            - Replacing it w/ a HTML element <div>
 
 
-- Inside a React app (e.g. "src/main.jsx")
-    - The "StrictMode" is imported using the statement "import"
+- In the practice project (src/main.jsx)
+    - Delete the "import" statement for the "StrictMode" component
 
         import { StrictMode } from "react";
 
-    - In the "createRoot(document.getElementById('root'))render()"
-        - The component <StrictMode> is called similar to that of a HTML element w/
-            - The corresponding content placed in-between
 
-                <StrictMode>
-                    ...
-                </StrictMode>
+    - In the "createRoot(document.getElementById("root")).render" method
+        - Replace the <StrictMode> component w/ an HTML element <div>
 
 
-- The "StrictMode" can be removed from a React application
-    - By removing corresponding "import" statement
-    - Replace the Component <StrictMode> w/ an HTML element <div>
+    - Save the changes
+        - Vite reloads a much simpler React app than the previous lesson
+
+        - The React app does NOT include the <StrictMode> component anymore
