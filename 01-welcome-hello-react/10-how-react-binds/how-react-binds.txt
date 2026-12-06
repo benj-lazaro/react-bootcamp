@@ -1,20 +1,42 @@
 How React Binds
 ---------------
-- A walkthrough on how a React app works
-    - Using the starter file's "src/main.jsx"
-    
+- A walkthrough on the practice code's "src/main.jsx" file
+    - The "createRoot" method
+        - Starts React on a page
 
-- The "createRoot()" function
-    - Imported from "react-dom/client"
-        - NOTE: React-DOM is a part of React that renders content on the browser
+    - The "react-dom" is part of React that
+        - Knows how to put (render) things in the DOM (i.e. browser)
 
-    - Calls the method "document.getElementById()"
-        - From the "createRoot()" function's parameter list
-            - To select a HTML element w/in the "index.html" file
+
+- When the "createRoot()" method is called
+    - The method "document.getElementById("root") is passed as an argument value
+        - This method accesses the "index.html" file
+
+        - Selects the HTML element w/ an attribute "id" of "root"
 
             <div id="root"></div>
 
-        - Chains the method ".render()"
-            - Accepts content (e.g. HTML element & data) as an argument value
-            - Renders the content in the selected HTML element
-            - Overwrites the previous content of the selected HTML element
+        - Returns the selected HTML element back to the "createRoot()" method
+
+    - The chained method ".render(<div>Hello</div>)"
+        - Replaces the returned HTML element w/ a new one that is passed as an argument value
+
+            <div>Hello</div>
+
+        - The new HTML element is rendered on the DOM
+
+    - NOTE: This demonstrates the simple logic on how React works
+
+
+- To confirm:
+    - Launch Chrome Dev Tools & click the "Elements" tab
+
+    - The previous HTML element is
+
+        <div id="root"></div>
+
+    - Replaced w/ 
+
+        <div id="root">
+            <div>Hello</div>
+        </div>
