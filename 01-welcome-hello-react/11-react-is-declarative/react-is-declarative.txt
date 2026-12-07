@@ -1,0 +1,54 @@
+React Is Declarative
+--------------------
+- React let you describe what UI should look like at anytime
+    - It automatically figures out how to change the DOM to match that
+
+    - It makes the code easier to read & understand
+        - Although the syntax is a bit odd
+        - It resembles a combination of JavaScript w/ HTML
+        - This syntax is referred to as JSX (JavaScript XML)
+
+    - React takes care of the performance optimizations
+
+
+- In the practice code
+    - Start up the React project
+
+        npm run dev
+
+
+    - In the "src/main.jsx" file
+        - Change rendered the HTML element <div> to <h1>
+        
+        - Save the changes
+            - React immediately updates the changes
+
+        - Demonstrates declarative programming 
+
+
+    - Comment the call on the "createRoot()" method
+        - Recreate the same output on the DOM 
+            - Using plain JavaScript 
+            - To demonstrate imperative programming
+
+        - Create a global constant named "rootElement"
+            - Assign the method "document.getElementById()" as value
+            - Pass "root" as an argument value
+
+        - Create another global constant named "h1Element"
+            - Assign the method "document.createElement()" as value
+            - Pass "h1" as an argument value
+
+        - Access the constant "h1Element"
+            - Chain the property ".textContent"
+            - Assign "Hello World!!" as value
+
+        - Access the constant "rootElement"
+            - Chain the method ".appendChild()" as value
+            - Pass "h1Element" as an argument value
+
+        - Save the changes
+            - The same output is rendered on the DOM
+
+            - The imperative approach took a considerable number of steps
+                - Compared to the declarative approach w/c took a single one
