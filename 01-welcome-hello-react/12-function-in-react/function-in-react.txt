@@ -1,0 +1,36 @@
+Function In React
+-----------------
+- Instead of directly passing the HTML elements as an argument value
+    - To the chained method ".render()" in order to render it on the DOM
+    
+    - Define a function that
+        - Returns the HTML element(s) intended to be rendered on the DOM
+
+    - Pass the function as an argument value to the chained method ".render()"
+        - This makes the React code readable
+
+        - Does NOT have to worry about passing everything as an argument value
+            - To the chained method ".render()"
+
+
+- In the practice code
+    - Define a function named "homePage"
+        - NOTE: Located before calling the method "createRoot()"    
+
+
+    - Inside the function "homePage()"
+        - Return the following HTML mark-up
+
+            <h1>Hello World</h1>
+
+    
+    - Replace the "<h1>Hello</h1>" argument value passed to the method ".render()"
+        - W/ the call to the function "homePage()"
+
+
+    - Save the changes
+        - React app reloads
+
+        - The message "Hello World" rendered on the DOM
+
+    
