@@ -1,0 +1,30 @@
+Separating Out Root
+-------------------
+- The creation of the root element can be written on a separate line of code
+    - Assigning the call to the method "createRoot()" to a constant
+    
+    - Access the constant on a separate line that
+        - Chains the method ".render()"
+
+        - The pass the function as an argument value that
+            - Returns the new HTML element that will be rendered on the DOM
+
+    - IMPORTANT:
+        - React code is contained w/in the selected HTML element w/ an "id" of "root"
+        
+        - HTML elements outside the selected is considered normal HTML mark-up
+
+
+- On the practice code (main.jsx)
+    - Create a global constant named "root"
+        - Cut & assign the call to the method "createRoot(document.getElementById("root"))" as value
+        - NOTE: Located right after the function "homePage()"
+
+    - Access the global constant "root"
+        - Chain the method ".render()"
+        - Pass the function "homePage()" as an argument value
+
+    - Save the changes
+        - React app automatically reloads
+
+        - Renders the text "Hello World" on the DOM
