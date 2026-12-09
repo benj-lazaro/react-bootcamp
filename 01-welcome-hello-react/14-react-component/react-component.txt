@@ -1,0 +1,45 @@
+React Component
+---------------
+- A component allows to break an application into reusable components
+    - These components can be used across multiple pages
+
+
+- To convert a normal (JavaScript) function into a React component
+    - Rename a function's name using the Pascal naming convention
+        - Capitalizes the 1st letter of each word on the function's name           
+
+    - Then a component is called as a self-closing tag in JSX
+        - e.g. <HomePage/>
+
+    - NOTE: Calling a React component multiple times w/in
+        - The parameter field of the method ".render()"
+        
+        - Triggers the following error:
+
+            "Adjacent JSX elements must be wrapped in an enclosed tag."
+
+        - To address this concern:
+            - Wrap the React components inside a parent HTML element (e.g. <div>)
+
+        - IMPORTANT: The same rule applies to a component that
+            - Returns multiple HTML elements
+            - It NEEDS to be wrapped inside a single (parent) HTML element
+
+
+- In the practice code (src/main.jsx)
+    - Rename the function "homePage()" into "HomePage()"
+        - Wrap the returned multiple HTML element <h1> w/in a parent HTML element <div>
+
+    
+    - In the parameter field of the method ".render()"
+        - Rename the call to the function "homePage()" into
+            - A self-closing tag <HomePage />
+
+        - Create multiple <HomePage /> components
+            - Wrapped w/in a parent HTML element <div>
+
+
+    - Save the changes
+        - React app reloads
+
+        - Multiple copies of "Hello World!" is rendered on the DOM
