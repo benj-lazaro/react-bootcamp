@@ -7,5 +7,3 @@ Prettier
         - Click the "Format On Save" checkbox
 
     - Close window to automatically apply changes
-        - From hereon VS Code will automatically format the project files 
-        - Using Prettier when saving the changes made
