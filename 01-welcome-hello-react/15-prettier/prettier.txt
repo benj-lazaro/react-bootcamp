@@ -1,0 +1,11 @@
+Prettier
+--------
+- Set the extension "Prettier" as the default formatter
+    - Launch VS Code's settings (CTRL + ,)
+    
+    - Type "format on save"
+        - Click the "Format On Save" checkbox
+
+    - Close window to automatically apply changes
+        - From hereon VS Code will automatically format the project files 
+        - Using Prettier when saving the changes made
