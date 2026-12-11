@@ -1,0 +1,57 @@
+Parent Child Component
+----------------------
+- To create another component
+    - Simply create a function
+        - Using the Pascal naming convention
+        - Doing so implicitly converts it into a component
+
+    - Pass the created component
+        - As an argument value to the method ".render()"
+            - Located w/in a parent HTML element
+
+        - Alternatively
+            - Place the component w/in another component
+            - Implicitly makes it as a child component
+
+
+- In the practice code (src/main.jsx)
+    - Create a function named "Footer"
+        - Using the Pascal naming convention
+        - In order to be implicitly convert into a component
+
+
+    - Inside the function "Footer()"
+        - Call the "return" statement
+
+        - Pass the following HTML mark-up as an argument value
+
+            <div>
+                <p>Made with Love by DotNetMastery</p>
+            </div>
+
+    
+    - The component <Footer />
+        - Can be passed as an argument value to the method ".render()"
+            - Adjacent to the component <HomePage />
+
+        - Alternatively
+            - Call the component <Footer /> w/in the component <HomePage />
+            - Effectively making <Footer /> as child component of <HomePage />
+
+    
+    - Refactor the HTML mark-up of the component <HomePage />
+        - From using HTML element <h1> to <p>
+
+        - Change the content from "Hello World!" into:
+
+            "We are super excited to learn React"
+
+        - NOTE: This is in preparation for Assignment 01
+
+    
+    - Save the changes
+        - React app automatically reloads
+
+
+        - The HTML mark-up of the component <Footer /> is rendered on the DOM
+            - Located beneath the HTML mark-up of the component <HomePage />
