@@ -1,0 +1,12 @@
+Assignment 01: Component
+------------------------
+- Create a new component named "Header" that
+    - Returns the following HTML mark-up
+
+        <h1>WWelcome to the React Course!</h1>
+
+
+- Inside the component <HomePage />
+    - Call the <Header /> as a child component
+    - Located above the HTML element <p>
+
