@@ -1,0 +1,32 @@
+Basic JavaScript Files
+----------------------
+- This section focuses on refreshing JavaScript fundamentals
+
+
+- On the practice project
+    - Create a new file named "index.js"
+
+
+    - Inside the file
+        - Create a function named "getDestination"
+
+
+    - In the function "getDestination()"
+        - Pass the following string value as an argument to "console.log()"
+
+            "Destination is set to 'New York'."
+
+    
+    - Outside the function "getDestination()"
+        - Call the function "getDestination()"
+
+
+    - Save the changes
+    
+    
+    - Press F5 (Start Debugging)
+        - Select "Node.js"
+        - VS Code launches the Debug console
+        - Executes the JavaScript file "index.js"
+        - Invokes the function "getDestination()"
+        
